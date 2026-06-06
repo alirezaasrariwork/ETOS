@@ -1,0 +1,10 @@
+
+  /*  صفحه اصلی */
+  .abs{
+    
+    transform: scale(0.7);        /* 50% اندازه اصلی */
+    transform-origin: center;     /* نقطه مرکزی */
+    margin-top:60px
+
+}
+

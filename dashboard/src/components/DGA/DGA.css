@@ -1,0 +1,14 @@
+
+
+  /* استایل متن مقدار گاز */
+  .gas-value {
+    fill: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: lighter;
+}
+
+#dga  {
+  margin-top: 100px;
+}
+

@@ -1,0 +1,25 @@
+
+/*گیج سرعت*/
+#speedometer {
+    position: fixed;
+    top: 80px;              /* زیر کادر آبی */
+    left: 10px;
+    width: 150px;
+    z-index: 50;
+  }
+  
+  #needle {
+     transform-origin: 7px 36px;
+    transition: transform 0.4s ease-in-out;
+  
+    
+  
+  }
+  
+  #valueBox {
+    font-size: 22px;
+    font-weight: bold;
+    text-anchor: middle;
+    dominant-baseline: middle;
+  }
+  

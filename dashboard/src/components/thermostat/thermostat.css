@@ -1,0 +1,62 @@
+
+/* ===== ترموستات ===== */
+.thermostat-widget{
+    position: fixed;
+    top: 79px;
+    right: 130px;
+    width: 107px;
+    height: 275px;
+    z-index: 100;
+  }
+  
+  /* خود SVG */
+  .thermostat-widget svg{
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  
+  /* کادر عدد دما زیر دماسنج */
+  #tempDisplay.temperature-display{
+    position: absolute;
+    left: 50%;
+    bottom: 10px;              /* زیر SVG */
+    transform: translateX(-50%);
+    
+    background: #fff;
+    color: #111;
+    font-size: 14px;
+    font-weight: 800;
+  
+    padding: 6px 10px;
+    border-radius: 10px;
+  
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    min-width: 72px;
+    text-align: center;
+  }
+  
+  /* رنگ عدد طبق دما (اختیاری) */
+  #tempDisplay.cold { color: #1e5bff; }
+  #tempDisplay.moderate { color: #f1c40f; }
+  #tempDisplay.warm { color: #ff8c00; }
+  #tempDisplay.hot { color: #e63946; }
+  
+  /* مایع رنگ دماسنج */
+  #Union_28 {
+    transform: translate(9px, 90px);
+  }
+  /* متن */
+  #temp-display {
+    position: absolute;
+    left: 50%;
+    bottom: 19px;
+    transform: translateX(-50%);
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 2px 13px;
+    border-radius: 0px;
+    z-index: 5;
+  }

@@ -1,0 +1,39 @@
+
+
+  /* بخش استاندارد ها  */
+/* بخش استانداردها */
+#standards-section {
+    position: fixed;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    
+  }
+    
+  #standards-section svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  /* فقط cursor */
+  #standards-section svg g[id^="Rectangle_97"] {
+    cursor: pointer;
+  }
+  
+  /* دکمه Graph */
+  #standards-section svg #Component_25_1 {
+    cursor: pointer;
+  }
+  
+  #standards-section svg #Component_25_1:hover {
+    filter: brightness(1.1);
+  }
+  
+  /* متن‌ها */
+  #standards-section svg text {
+    pointer-events: none;
+  }
+  
+  

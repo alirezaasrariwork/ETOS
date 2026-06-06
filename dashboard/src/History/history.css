@@ -1,0 +1,173 @@
+/* --- Color Variables --- */
+:root {
+    --bg-color: #252847;       /* Main background color */
+    --primary-blue: #007bff;   /* Primary blue */
+    --dark-blue: #172148;      /* Dark blue (for cards and headers) */
+    --light-blue: #e8f2ff;     /* Very light blue (for text and buttons) */
+    --text-grey: #cccccc;      /* Grey (for labels) */
+    --text-white: #ffffff;
+    --border-color: #2c3560;   /* Table border color */
+    --success: #28a745;        /* Green for normal status */
+    --warning: #ffc107;        /* Yellow for warning status */
+    --danger: #dc3545;         /* Red for danger status */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    line-height: 1.6;
+    padding: 20px;
+    direction: ltr; /* English text direction */
+    height: 100%; /* ارتفاع کامل مرورگر */
+    overflow: hidden; /* جلوگیری از اسکرول کل صفحه */
+}
+
+/* --- Main Wrapper --- */
+.main-wrapper {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- Page Header --- */
+.page-header {
+    margin-bottom: 30px;
+    text-align: center;
+    padding: 20px;
+    background-color: var(--dark-blue);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.page-header h1 {
+    color: var(--light-blue);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-grey);
+    font-size: 1rem;
+}
+
+/* --- History Container --- */
+.history-container {
+    background-color: var(--dark-blue);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    overflow-x: auto; /* Horizontal scroll for mobile */
+    max-height: 400px;
+    overflow-y: auto;
+    
+}
+
+.table-wrapper {
+    min-width: 1200px; /* Minimum width to prevent layout breaking */
+}
+
+/* --- Table Styling --- */
+#historyTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+#historyTable th, 
+#historyTable td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+
+/* Table Header */
+#historyTable thead tr {
+    background-color: #1e2950; /* Slightly lighter than dark-blue */
+    color: var(--light-blue);
+}
+
+#historyTable th {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+#historyTable th:first-child {
+    border-top-left-radius: 8px;
+}
+
+#historyTable th:last-child {
+    border-top-right-radius: 8px;
+}
+
+/* Table Rows */
+#historyTable tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+#historyTable tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+#historyTable tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
+#historyTable td {
+    color: var(--text-white);
+}
+
+/* --- Status Styling --- */
+.status-normal {
+    color: var(--success);
+    font-weight: bold;
+    background-color: rgba(40, 167, 69, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.status-warning {
+    color: var(--warning);
+    font-weight: bold;
+    background-color: rgba(255, 193, 7, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.status-danger {
+    color: var(--danger);
+    font-weight: bold;
+    background-color: rgba(220, 53, 69, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.tdcg-val {
+    font-weight: bold;
+    color: var(--primary-blue);
+    font-size: 1.1em;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+    
+  
+    
+    #historyTable th, 
+    #historyTable td {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+}

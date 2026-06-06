@@ -1,0 +1,14 @@
+{
+  "gases": [
+    { "id": "Rectangle_90",  "name": "C2H2",     "y": 40  },
+    { "id": "Rectangle_91",  "name": "C2H4",     "y": 90  },
+    { "id": "Rectangle_92",  "name": "C2H6",     "y": 140 },
+    { "id": "Rectangle_93",  "name": "H2",       "y": 245 },
+    { "id": "Rectangle_94",  "name": "Co",       "y": 345 },
+    { "id": "Rectangle_95",  "name": "CO2",      "y": 400 },
+    { "id": "Rectangle_96",  "name": "REL H2O",  "y": 505 },
+    { "id": "Rectangle_269", "name": "CH4",      "y": 30, "appendGroup": true },
+    { "id": "Rectangle_270", "name": "O2",       "y": 30, "appendGroup": true },
+    { "id": "Rectangle_271", "name": "TDCG",     "y": 30, "appendGroup": true }
+  ]
+}

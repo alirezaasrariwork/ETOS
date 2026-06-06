@@ -1,0 +1,51 @@
+
+/* --- ساختار کلی صفحه --- */
+
+/* نوار سمت راست */
+.sidebar {
+    position: fixed; /* ثابت در سمت راست صفحه */
+    top: 10px;       /* فاصله از بالا (طبق درخواست قبلی) */
+    right: 0;        /* چسبیده به راست */
+    width: 120px;
+    height: 80vh;    /* ارتفاع منو */
+    background-color: transparent; /* شفاف یا رنگ پس‌زمینه دلخواه */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;       /* فاصله بین آیتم‌ها (کم شده) */
+    padding-top: 10px;
+    z-index: 1000;   /* بالاتر از همه چیز */
+  }
+  
+  /* آیتم‌های منو */
+  .menu-item {
+    width: 90px;
+    height: 90px;
+    background-color: #E8F2FF;
+    border-radius: 12px;
+    color: #252847;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 0 10px;
+    
+  }
+  
+  .menu-item:hover,
+  .menu-item.active {
+    background-color: #c5dbff;
+  }
+  
+  .menu-item i {
+    font-size: 22px;
+  }
+  
+  .menu-item span {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  

@@ -1,0 +1,28 @@
+
+/* داشبورد */
+#doshbord1 {
+    position: fixed;
+    top: 54%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 500px;
+  }
+  
+
+#randomNumberDisplay {
+    position: absolute; /* برای اینکه بتوانیم آن را دقیقاً در موقعیت دلخواه قرار دهیم */
+    top: 373px; /* ارتفاع عمودی بالای باکس شما (تقریباً وسط ارتفاع 22 پیکسل) */
+    left: 40px; /* موقعیت افقی داخل باکس شما */
+    width: 40px; /* عرض برای نگه داشتن متن */
+    height: 20px; /* ارتفاع برای نگه داشتن متن */
+    display: flex; /* استفاده از flexbox برای تراز کردن متن */
+    justify-content: center; /* تراز افقی وسط */
+    align-items: center; /* تراز عمودی وسط */
+    font-size: 14px; /* اندازه فونت را تنظیم کنید تا مناسب باکس باشد */
+    color: black; /* رنگ متن */
+    z-index: 10; /* اطمینان از اینکه بالاتر از SVG قرار گیرد */
+    overflow: hidden; /* اگر متن از باکس بیرون زد، آن را پنهان کند */
+    white-space: nowrap; /* از شکستن خط جلوگیری کند */
+  }
+  

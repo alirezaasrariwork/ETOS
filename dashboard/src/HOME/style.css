@@ -1,0 +1,355 @@
+/* رنگ‌بندی کلی */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #252847;
+  color: #fff;
+  /* اضافه کردن ارتفاع کامل برای جلوگیری از مشکلات اسکرول */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* --- ساختار کلی صفحه --- */
+
+/* نوار سمت راست */
+.sidebar {
+  position: fixed;
+  /* ثابت در سمت راست صفحه */
+  top: 10px;
+  /* فاصله از بالا (طبق درخواست قبلی) */
+  right: 0;
+  /* چسبیده به راست */
+  width: 120px;
+  height: 80vh;
+  /* ارتفاع منو */
+  background-color: transparent;
+  /* شفاف یا رنگ پس‌زمینه دلخواه */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  /* فاصله بین آیتم‌ها (کم شده) */
+  padding-top: 10px;
+  z-index: 1000;
+  /* بالاتر از همه چیز */
+}
+
+/* آیتم‌های منو */
+.menu-item {
+  width: 90px;
+  height: 90px;
+  background-color: #E8F2FF;
+  border-radius: 12px;
+  color: #252847;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 10px;
+
+}
+
+.menu-item:hover,
+.menu-item.active {
+  background-color: #c5dbff;
+}
+
+.menu-item i {
+  font-size: 22px;
+}
+
+.menu-item span {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* //////////////////////////////////////////////// */
+/* --- نوار پایین (اضافه شده) --- */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 120px;
+  /* تا جلوی منوی سمت راست کشیده می‌شود */
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 900;
+  /* پایین‌تر از منوی سمت راست */
+  /* dir: ltr; */
+  /* چیدمان چپ به راست */
+}
+
+.bar-item {
+  display: flex;
+  align-items: center;
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  gap: 8px;
+}
+
+/* --- بخش اصلی صفحه (محتوا) --- */
+.main-content {
+  /* فاصله دادن به محتوا تا زیر منوها نرود */
+  margin-right: 130px;
+  /* فاصله از راست (عرض منو + کمی فاصله) */
+  margin-bottom: 70px;
+  /* فاصله از پایین (ارتفاع نوار پایین + کمی فاصله) */
+  margin-left: 20px;
+  margin-top: 20px;
+
+  /* وسط چین کردن محتوا */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 100px);
+  /* ارتفاع حداقل */
+}
+
+
+/* --- استایل‌های مربوط به هدر SVG --- */
+.main-header {
+  margin-top: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 120px);
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  height: 49px;
+  color: #ffffff;
+  background-color: #007bff;
+  /* رنگ پس‌زمینه */
+}
+
+
+.header-link {
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.header-link:hover {
+  opacity: 0.8;
+}
+
+
+
+
+/* ===== ترموستات ===== */
+.thermostat-widget {
+  position: fixed;
+  top: 79px;
+  right: 130px;
+  width: 107px;
+  height: 275px;
+  z-index: 100;
+}
+
+/* خود SVG */
+.thermostat-widget svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* کادر عدد دما زیر دماسنج */
+#tempDisplay.temperature-display {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  /* زیر SVG */
+  transform: translateX(-50%);
+
+  background: #fff;
+  color: #111;
+  font-size: 14px;
+  font-weight: 800;
+
+  padding: 6px 10px;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  min-width: 72px;
+  text-align: center;
+}
+
+/* رنگ عدد طبق دما (اختیاری) */
+#tempDisplay.cold {
+  color: #1e5bff;
+}
+
+#tempDisplay.moderate {
+  color: #f1c40f;
+}
+
+#tempDisplay.warm {
+  color: #ff8c00;
+}
+
+#tempDisplay.hot {
+  color: #e63946;
+}
+
+/* مایع رنگ دماسنج */
+/* #Union_28 { */
+  /* transform: translate(10px, 75px); */
+  /* border-radius: 0 0 50px 40px;  */
+
+
+/* } */
+
+
+
+/* متن */
+#temp-display {
+  position: absolute;
+  left: 50%;
+  bottom: 19px;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #333;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 2px 13px;
+  border-radius: 0px;
+  z-index: 5;
+}
+
+
+
+
+/*گیج سرعت*/
+#speedometer {
+  position: fixed;
+  top: 80px;
+  /* زیر کادر آبی */
+  left: 10px;
+  width: 150px;
+  z-index: 50;
+}
+
+#needle {
+  transform-origin: 7px 36px;
+  transition: transform 0.4s ease-in-out;
+
+
+
+}
+
+#valueBox {
+  font-size: 22px;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+/* داشبورد */
+#doshbord1 {
+  position: fixed;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px;
+  height: 500px;
+}
+
+
+#randomNumberDisplay {
+  position: absolute;
+  /* برای اینکه بتوانیم آن را دقیقاً در موقعیت دلخواه قرار دهیم */
+  top: 373px;
+  /* ارتفاع عمودی بالای باکس شما (تقریباً وسط ارتفاع 22 پیکسل) */
+  left: 40px;
+  /* موقعیت افقی داخل باکس شما */
+  width: 40px;
+  /* عرض برای نگه داشتن متن */
+  height: 20px;
+  /* ارتفاع برای نگه داشتن متن */
+  display: flex;
+  /* استفاده از flexbox برای تراز کردن متن */
+  justify-content: center;
+  /* تراز افقی وسط */
+  align-items: center;
+  /* تراز عمودی وسط */
+  font-size: 14px;
+  /* اندازه فونت را تنظیم کنید تا مناسب باکس باشد */
+  color: black;
+  /* رنگ متن */
+  z-index: 10;
+  /* اطمینان از اینکه بالاتر از SVG قرار گیرد */
+  overflow: hidden;
+  /* اگر متن از باکس بیرون زد، آن را پنهان کند */
+  white-space: nowrap;
+  /* از شکستن خط جلوگیری کند */
+}
+
+
+
+/*  ////////////////////*/
+
+.button-container {
+  position: fixed;
+  display: grid;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  bottom: 270px;
+  left: 10px;
+}
+
+
+.dga-corner-button {
+  bottom: 370px;
+  /* فاصله از پایین صفحه */
+  align-items: center;
+  flex-direction: column;
+  display: flex;
+  /* اجازه می‌دهد padding و margin تنظیم شود */
+  padding: 10px 20px;
+  /* فضای داخلی دکمه */
+  background-color: #007bff;
+  /* رنگ پس‌زمینه (آبی) */
+  color: white;
+  /* رنگ متن */
+  text-decoration: none;
+  /* حذف خط زیر لینک */
+  border-radius: 5px;
+  /* گرد کردن گوشه‌های دکمه */
+  font-size: 16px;
+  /* اندازه فونت */
+  font-weight: bold;
+  /* ضخامت فونت */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  /* سایه برای عمق بیشتر */
+  transition: background-color 0.3s ease;
+  /* افکت نرم هنگام هاور */
+}
+
+.dga-corner-button:hover {
+  background-color: #0056b3;
+  cursor: pointer;
+}
+
+
+
+.gas-fill {
+  fill: #1B4AFE;
+}
+
+.gas-value {
+  fill: #000000;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
